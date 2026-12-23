@@ -14,3 +14,4 @@
 .cxx
 local.properties
 app/src/main/java/com/talhakilic/bookapp/util/Constants.kt
+.idea/deviceManager.xml
